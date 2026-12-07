@@ -1,3 +1,4 @@
 # Ignore the target directory and executable files
 *target/
-.exe
+*.exe
+*.pdb
